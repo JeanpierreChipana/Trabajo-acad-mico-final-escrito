@@ -1,0 +1,401 @@
+id_calificacion,id_pelicula,usuario,pais_usuario,puntaje,fecha,titulo,genero,anio,duracion_min,director,decada,mes
+1,22,Rodrigo,España,6,2026-01-01,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-01
+2,7,Iván,Perú,8,2026-01-01,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-01
+3,7,Teresa,México,10,2026-01-01,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-01
+4,6,Natalia,España,8,2026-01-02,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-01
+5,20,Andrés,Perú,7,2026-01-03,Amélie,Comedia,2001,122,Jean-Pierre Jeunet,2000,2026-01
+6,9,Paola,Colombia,8,2026-01-04,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-01
+7,28,Lucía,Chile,10,2026-01-05,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-01
+8,13,Felipe,Colombia,9,2026-01-08,Toy Story,Animación,1995,81,John Lasseter,1990,2026-01
+9,9,Óscar,Perú,8,2026-01-08,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-01
+10,24,Valeria,México,10,2026-01-08,El viaje de Chihiro,Animación,2001,125,Hayao Miyazaki,2000,2026-01
+11,16,Álvaro,Chile,7,2026-01-10,La La Land,Musical,2016,128,Damien Chazelle,2010,2026-01
+12,28,Miguel,Perú,9,2026-01-11,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-01
+13,24,Andrés,Perú,8,2026-01-13,El viaje de Chihiro,Animación,2001,125,Hayao Miyazaki,2000,2026-01
+14,25,Carmen,Perú,10,2026-01-14,Whiplash,Drama,2014,106,Damien Chazelle,2010,2026-01
+15,22,Sergio,Chile,6,2026-01-15,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-01
+16,1,Javier,Colombia,10,2026-01-15,El Padrino,Crimen,1972,175,Francis Ford Coppola,1970,2026-01
+17,9,Camila,Perú,8,2026-01-16,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-01
+18,19,Paola,Colombia,10,2026-01-17,El Laberinto del Fauno,Fantasía,2006,118,Guillermo del Toro,2000,2026-01
+19,20,Felipe,Colombia,8,2026-01-19,Amélie,Comedia,2001,122,Jean-Pierre Jeunet,2000,2026-01
+20,22,Rodrigo,España,9,2026-01-20,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-01
+21,1,Raúl,Perú,10,2026-01-21,El Padrino,Crimen,1972,175,Francis Ford Coppola,1970,2026-01
+22,6,Lucía,Chile,9,2026-01-21,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-01
+23,28,Jorge,Chile,8,2026-01-21,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-01
+24,14,Óscar,Perú,7,2026-01-22,Buscando a Nemo,Animación,2003,100,Andrew Stanton,2000,2026-01
+25,29,Patricia,Perú,8,2026-01-23,Volver al futuro,Ciencia ficción,1985,116,Robert Zemeckis,1980,2026-01
+26,6,Tomás,Colombia,10,2026-01-23,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-01
+27,6,Felipe,Colombia,9,2026-01-26,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-01
+28,16,Tomás,Colombia,8,2026-01-26,La La Land,Musical,2016,128,Damien Chazelle,2010,2026-01
+29,9,Sergio,Chile,10,2026-01-27,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-01
+30,24,Patricia,Perú,10,2026-01-28,El viaje de Chihiro,Animación,2001,125,Hayao Miyazaki,2000,2026-01
+31,29,Rosa,Argentina,7,2026-01-30,Volver al futuro,Ciencia ficción,1985,116,Robert Zemeckis,1980,2026-01
+32,2,Patricia,Perú,7,2026-02-01,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-02
+33,3,Elena,Perú,8,2026-02-01,Coco,Animación,2017,105,Lee Unkrich,2010,2026-02
+34,17,Luis,Perú,6,2026-02-01,Joker,Drama,2019,122,Todd Phillips,2010,2026-02
+35,4,Silvia,Argentina,10,2026-02-02,Parásitos,Thriller,2019,132,Bong Joon-ho,2010,2026-02
+36,3,Paola,Colombia,7,2026-02-02,Coco,Animación,2017,105,Lee Unkrich,2010,2026-02
+37,28,Paola,Colombia,9,2026-02-02,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-02
+38,29,Valeria,México,7,2026-02-02,Volver al futuro,Ciencia ficción,1985,116,Robert Zemeckis,1980,2026-02
+39,23,Sergio,Chile,7,2026-02-03,Psicosis,Terror,1960,109,Alfred Hitchcock,1960,2026-02
+40,26,Lucía,Chile,8,2026-02-04,Django sin cadenas,Western,2012,165,Quentin Tarantino,2010,2026-02
+41,9,Óscar,Perú,9,2026-02-05,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-02
+42,6,Javier,Colombia,8,2026-02-06,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-02
+43,20,Mónica,Argentina,7,2026-02-07,Amélie,Comedia,2001,122,Jean-Pierre Jeunet,2000,2026-02
+44,2,Teresa,México,9,2026-02-07,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-02
+45,6,Joaquín,Colombia,10,2026-02-08,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-02
+46,20,Andrés,Perú,6,2026-02-08,Amélie,Comedia,2001,122,Jean-Pierre Jeunet,2000,2026-02
+47,24,Felipe,Colombia,7,2026-02-08,El viaje de Chihiro,Animación,2001,125,Hayao Miyazaki,2000,2026-02
+48,3,Andrés,Perú,9,2026-02-08,Coco,Animación,2017,105,Lee Unkrich,2010,2026-02
+49,11,Felipe,Colombia,8,2026-02-09,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-02
+50,6,Camila,Perú,9,2026-02-09,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-02
+51,8,Gabriela,Argentina,7,2026-02-09,Titanic,Romance,1997,194,James Cameron,1990,2026-02
+52,19,Gabriela,Argentina,9,2026-02-10,El Laberinto del Fauno,Fantasía,2006,118,Guillermo del Toro,2000,2026-02
+53,2,Lorena,Argentina,10,2026-02-10,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-02
+54,11,Ana,Colombia,10,2026-02-10,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-02
+55,24,Iván,Perú,9,2026-02-10,El viaje de Chihiro,Animación,2001,125,Hayao Miyazaki,2000,2026-02
+56,28,Teresa,México,9,2026-02-11,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-02
+57,15,María,Perú,9,2026-02-11,El Silencio de los Inocentes,Thriller,1991,118,Jonathan Demme,1990,2026-02
+58,11,Camila,Perú,8,2026-02-13,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-02
+59,29,Jorge,Chile,8,2026-02-13,Volver al futuro,Ciencia ficción,1985,116,Robert Zemeckis,1980,2026-02
+60,3,Sergio,Chile,9,2026-02-13,Coco,Animación,2017,105,Lee Unkrich,2010,2026-02
+61,25,Ricardo,México,8,2026-02-14,Whiplash,Drama,2014,106,Damien Chazelle,2010,2026-02
+62,5,Raúl,Perú,10,2026-02-15,Origen,Ciencia ficción,2010,148,Christopher Nolan,2010,2026-02
+63,23,Valeria,México,9,2026-02-16,Psicosis,Terror,1960,109,Alfred Hitchcock,1960,2026-02
+64,4,Luis,Perú,9,2026-02-16,Parásitos,Thriller,2019,132,Bong Joon-ho,2010,2026-02
+65,28,Carlos,Perú,8,2026-02-17,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-02
+66,20,Patricia,Perú,8,2026-02-17,Amélie,Comedia,2001,122,Jean-Pierre Jeunet,2000,2026-02
+67,18,Valeria,México,8,2026-02-19,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-02
+68,12,Carlos,Perú,9,2026-02-20,Gladiador,Acción,2000,155,Ridley Scott,2000,2026-02
+69,24,Joaquín,Colombia,10,2026-02-20,El viaje de Chihiro,Animación,2001,125,Hayao Miyazaki,2000,2026-02
+70,15,Carlos,Perú,10,2026-02-20,El Silencio de los Inocentes,Thriller,1991,118,Jonathan Demme,1990,2026-02
+71,21,Iván,Perú,8,2026-02-20,"Alien, el octavo pasajero",Terror,1979,117,Ridley Scott,1970,2026-02
+72,11,Patricia,Perú,9,2026-02-20,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-02
+73,13,Iván,Perú,9,2026-02-20,Toy Story,Animación,1995,81,John Lasseter,1990,2026-02
+74,10,Rosa,Argentina,9,2026-02-20,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-02
+75,29,Mónica,Argentina,8,2026-02-21,Volver al futuro,Ciencia ficción,1985,116,Robert Zemeckis,1980,2026-02
+76,28,Ricardo,México,10,2026-02-22,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-02
+77,8,Álvaro,Chile,9,2026-02-22,Titanic,Romance,1997,194,James Cameron,1990,2026-02
+78,16,Elena,Perú,6,2026-02-23,La La Land,Musical,2016,128,Damien Chazelle,2010,2026-02
+79,17,Álvaro,Chile,9,2026-02-24,Joker,Drama,2019,122,Todd Phillips,2010,2026-02
+80,10,Raúl,Perú,9,2026-02-25,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-02
+81,15,Paola,Colombia,9,2026-02-25,El Silencio de los Inocentes,Thriller,1991,118,Jonathan Demme,1990,2026-02
+82,3,Carlos,Perú,10,2026-02-26,Coco,Animación,2017,105,Lee Unkrich,2010,2026-02
+83,21,Ana,Colombia,7,2026-02-27,"Alien, el octavo pasajero",Terror,1979,117,Ridley Scott,1970,2026-02
+84,13,Ana,Colombia,10,2026-02-28,Toy Story,Animación,1995,81,John Lasseter,1990,2026-02
+85,6,Claudia,Argentina,8,2026-02-28,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-02
+86,28,Claudia,Argentina,9,2026-02-28,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-02
+87,18,Luis,Perú,9,2026-03-01,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-03
+88,17,Patricia,Perú,5,2026-03-01,Joker,Drama,2019,122,Todd Phillips,2010,2026-03
+89,19,Hugo,Perú,10,2026-03-03,El Laberinto del Fauno,Fantasía,2006,118,Guillermo del Toro,2000,2026-03
+90,8,Rosa,Argentina,8,2026-03-03,Titanic,Romance,1997,194,James Cameron,1990,2026-03
+91,14,Álvaro,Chile,9,2026-03-04,Buscando a Nemo,Animación,2003,100,Andrew Stanton,2000,2026-03
+92,10,Daniela,Perú,7,2026-03-04,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-03
+93,16,Mónica,Argentina,9,2026-03-05,La La Land,Musical,2016,128,Damien Chazelle,2010,2026-03
+94,28,Rodrigo,España,10,2026-03-05,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-03
+95,2,Carmen,Perú,8,2026-03-06,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-03
+96,6,Carmen,Perú,9,2026-03-06,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-03
+97,1,Iván,Perú,8,2026-03-07,El Padrino,Crimen,1972,175,Francis Ford Coppola,1970,2026-03
+98,17,Sergio,Chile,8,2026-03-08,Joker,Drama,2019,122,Todd Phillips,2010,2026-03
+99,8,Pedro,México,10,2026-03-08,Titanic,Romance,1997,194,James Cameron,1990,2026-03
+100,28,Óscar,Perú,8,2026-03-08,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-03
+101,6,Fernanda,Perú,9,2026-03-09,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-03
+102,8,Sofía,España,7,2026-03-10,Titanic,Romance,1997,194,James Cameron,1990,2026-03
+103,28,Teresa,México,10,2026-03-11,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-03
+104,30,Carmen,Perú,9,2026-03-11,Amores perros,Drama,2000,154,Alejandro González Iñárritu,2000,2026-03
+105,29,Daniela,Perú,10,2026-03-12,Volver al futuro,Ciencia ficción,1985,116,Robert Zemeckis,1980,2026-03
+106,3,Javier,Colombia,9,2026-03-14,Coco,Animación,2017,105,Lee Unkrich,2010,2026-03
+107,9,Martín,Colombia,8,2026-03-14,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-03
+108,13,Martín,Colombia,9,2026-03-15,Toy Story,Animación,1995,81,John Lasseter,1990,2026-03
+109,22,Javier,Colombia,9,2026-03-16,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-03
+110,25,Sergio,Chile,9,2026-03-16,Whiplash,Drama,2014,106,Damien Chazelle,2010,2026-03
+111,7,Teresa,México,8,2026-03-17,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-03
+112,30,Álvaro,Chile,9,2026-03-18,Amores perros,Drama,2000,154,Alejandro González Iñárritu,2000,2026-03
+113,8,Fernanda,Perú,6,2026-03-18,Titanic,Romance,1997,194,James Cameron,1990,2026-03
+114,7,Valeria,México,8,2026-03-19,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-03
+115,25,Carlos,Perú,8,2026-03-19,Whiplash,Drama,2014,106,Damien Chazelle,2010,2026-03
+116,26,Rosa,Argentina,7,2026-03-19,Django sin cadenas,Western,2012,165,Quentin Tarantino,2010,2026-03
+117,22,Luis,Perú,9,2026-03-20,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-03
+118,23,Patricia,Perú,9,2026-03-21,Psicosis,Terror,1960,109,Alfred Hitchcock,1960,2026-03
+119,28,Jorge,Chile,9,2026-03-22,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-03
+120,27,Carmen,Perú,7,2026-03-22,Intensamente,Animación,2015,95,Pete Docter,2010,2026-03
+121,21,Sergio,Chile,8,2026-03-22,"Alien, el octavo pasajero",Terror,1979,117,Ridley Scott,1970,2026-03
+122,24,Javier,Colombia,10,2026-03-23,El viaje de Chihiro,Animación,2001,125,Hayao Miyazaki,2000,2026-03
+123,13,Tomás,Colombia,9,2026-03-23,Toy Story,Animación,1995,81,John Lasseter,1990,2026-03
+124,17,Fernanda,Perú,7,2026-03-24,Joker,Drama,2019,122,Todd Phillips,2010,2026-03
+125,9,Sofía,España,8,2026-03-24,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-03
+126,16,Diego,Perú,10,2026-03-25,La La Land,Musical,2016,128,Damien Chazelle,2010,2026-03
+127,18,Óscar,Perú,9,2026-03-26,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-03
+128,13,Javier,Colombia,9,2026-03-26,Toy Story,Animación,1995,81,John Lasseter,1990,2026-03
+129,4,Pedro,México,7,2026-03-26,Parásitos,Thriller,2019,132,Bong Joon-ho,2010,2026-03
+130,15,Raúl,Perú,9,2026-03-27,El Silencio de los Inocentes,Thriller,1991,118,Jonathan Demme,1990,2026-03
+131,19,Natalia,España,8,2026-03-31,El Laberinto del Fauno,Fantasía,2006,118,Guillermo del Toro,2000,2026-03
+132,27,Fernanda,Perú,7,2026-04-02,Intensamente,Animación,2015,95,Pete Docter,2010,2026-04
+133,14,Lorena,Argentina,9,2026-04-03,Buscando a Nemo,Animación,2003,100,Andrew Stanton,2000,2026-04
+134,18,Felipe,Colombia,9,2026-04-04,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-04
+135,12,Rosa,Argentina,7,2026-04-04,Gladiador,Acción,2000,155,Ridley Scott,2000,2026-04
+136,11,Rosa,Argentina,9,2026-04-07,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-04
+137,28,Lorena,Argentina,8,2026-04-07,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-04
+138,16,Lorena,Argentina,6,2026-04-08,La La Land,Musical,2016,128,Damien Chazelle,2010,2026-04
+139,14,Rodrigo,España,9,2026-04-08,Buscando a Nemo,Animación,2003,100,Andrew Stanton,2000,2026-04
+140,29,Natalia,España,8,2026-04-08,Volver al futuro,Ciencia ficción,1985,116,Robert Zemeckis,1980,2026-04
+141,21,Pedro,México,10,2026-04-09,"Alien, el octavo pasajero",Terror,1979,117,Ridley Scott,1970,2026-04
+142,28,Álvaro,Chile,10,2026-04-09,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-04
+143,11,Lorena,Argentina,9,2026-04-10,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-04
+144,14,Claudia,Argentina,7,2026-04-10,Buscando a Nemo,Animación,2003,100,Andrew Stanton,2000,2026-04
+145,11,Fernanda,Perú,8,2026-04-15,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-04
+146,30,Joaquín,Colombia,8,2026-04-17,Amores perros,Drama,2000,154,Alejandro González Iñárritu,2000,2026-04
+147,2,Rosa,Argentina,10,2026-04-19,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-04
+148,10,Hugo,Perú,8,2026-04-19,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-04
+149,7,Álvaro,Chile,9,2026-04-20,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-04
+150,6,Andrés,Perú,10,2026-04-20,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-04
+151,24,Joaquín,Colombia,10,2026-04-21,El viaje de Chihiro,Animación,2001,125,Hayao Miyazaki,2000,2026-04
+152,18,Javier,Colombia,7,2026-04-21,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-04
+153,4,Gabriela,Argentina,7,2026-04-22,Parásitos,Thriller,2019,132,Bong Joon-ho,2010,2026-04
+154,10,Joaquín,Colombia,10,2026-04-23,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-04
+155,21,Carmen,Perú,5,2026-04-23,"Alien, el octavo pasajero",Terror,1979,117,Ridley Scott,1970,2026-04
+156,18,María,Perú,10,2026-04-23,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-04
+157,25,Jorge,Chile,8,2026-04-24,Whiplash,Drama,2014,106,Damien Chazelle,2010,2026-04
+158,8,Paola,Colombia,7,2026-04-25,Titanic,Romance,1997,194,James Cameron,1990,2026-04
+159,3,Hugo,Perú,10,2026-04-26,Coco,Animación,2017,105,Lee Unkrich,2010,2026-04
+160,2,Patricia,Perú,8,2026-04-26,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-04
+161,26,Gabriela,Argentina,8,2026-04-27,Django sin cadenas,Western,2012,165,Quentin Tarantino,2010,2026-04
+162,2,Carlos,Perú,8,2026-04-28,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-04
+163,16,Mónica,Argentina,8,2026-04-30,La La Land,Musical,2016,128,Damien Chazelle,2010,2026-04
+164,2,Gabriela,Argentina,8,2026-05-01,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-05
+165,21,Andrés,Perú,9,2026-05-01,"Alien, el octavo pasajero",Terror,1979,117,Ridley Scott,1970,2026-05
+166,10,Raúl,Perú,7,2026-05-01,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-05
+167,2,Teresa,México,10,2026-05-02,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-05
+168,2,Jorge,Chile,10,2026-05-02,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-05
+169,11,Gabriela,Argentina,10,2026-05-02,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-05
+170,3,Hugo,Perú,6,2026-05-03,Coco,Animación,2017,105,Lee Unkrich,2010,2026-05
+171,18,Rosa,Argentina,7,2026-05-03,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-05
+172,1,Silvia,Argentina,9,2026-05-03,El Padrino,Crimen,1972,175,Francis Ford Coppola,1970,2026-05
+173,5,Tomás,Colombia,10,2026-05-04,Origen,Ciencia ficción,2010,148,Christopher Nolan,2010,2026-05
+174,7,Mónica,Argentina,8,2026-05-05,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-05
+175,2,Sergio,Chile,8,2026-05-05,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-05
+176,11,Sofía,España,9,2026-05-05,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-05
+177,24,Andrés,Perú,8,2026-05-06,El viaje de Chihiro,Animación,2001,125,Hayao Miyazaki,2000,2026-05
+178,18,Lorena,Argentina,8,2026-05-07,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-05
+179,2,Sofía,España,8,2026-05-08,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-05
+180,5,Álvaro,Chile,8,2026-05-09,Origen,Ciencia ficción,2010,148,Christopher Nolan,2010,2026-05
+181,27,Rosa,Argentina,8,2026-05-09,Intensamente,Animación,2015,95,Pete Docter,2010,2026-05
+182,6,Daniela,Perú,7,2026-05-09,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-05
+183,30,Carmen,Perú,6,2026-05-09,Amores perros,Drama,2000,154,Alejandro González Iñárritu,2000,2026-05
+184,22,Patricia,Perú,10,2026-05-10,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-05
+185,12,Carlos,Perú,7,2026-05-10,Gladiador,Acción,2000,155,Ridley Scott,2000,2026-05
+186,4,Carmen,Perú,10,2026-05-15,Parásitos,Thriller,2019,132,Bong Joon-ho,2010,2026-05
+187,18,Carmen,Perú,7,2026-05-17,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-05
+188,22,Miguel,Perú,9,2026-05-17,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-05
+189,28,Teresa,México,10,2026-05-17,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-05
+190,29,Rodrigo,España,7,2026-05-17,Volver al futuro,Ciencia ficción,1985,116,Robert Zemeckis,1980,2026-05
+191,24,Óscar,Perú,7,2026-05-18,El viaje de Chihiro,Animación,2001,125,Hayao Miyazaki,2000,2026-05
+192,9,Felipe,Colombia,10,2026-05-19,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-05
+193,7,Andrés,Perú,10,2026-05-20,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-05
+194,30,Óscar,Perú,7,2026-05-21,Amores perros,Drama,2000,154,Alejandro González Iñárritu,2000,2026-05
+195,27,Valeria,México,8,2026-05-21,Intensamente,Animación,2015,95,Pete Docter,2010,2026-05
+196,11,Ricardo,México,8,2026-05-22,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-05
+197,12,Javier,Colombia,8,2026-05-22,Gladiador,Acción,2000,155,Ridley Scott,2000,2026-05
+198,1,Lucía,Chile,10,2026-05-23,El Padrino,Crimen,1972,175,Francis Ford Coppola,1970,2026-05
+199,6,Natalia,España,8,2026-05-23,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-05
+200,1,Mónica,Argentina,9,2026-05-23,El Padrino,Crimen,1972,175,Francis Ford Coppola,1970,2026-05
+201,6,Rodrigo,España,7,2026-05-25,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-05
+202,1,Gabriela,Argentina,10,2026-05-25,El Padrino,Crimen,1972,175,Francis Ford Coppola,1970,2026-05
+203,28,Raúl,Perú,10,2026-05-26,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-05
+204,26,Lorena,Argentina,7,2026-05-26,Django sin cadenas,Western,2012,165,Quentin Tarantino,2010,2026-05
+205,30,Daniela,Perú,7,2026-05-27,Amores perros,Drama,2000,154,Alejandro González Iñárritu,2000,2026-05
+206,9,Carlos,Perú,7,2026-05-28,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-05
+207,22,Fernanda,Perú,8,2026-05-29,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-05
+208,26,Patricia,Perú,6,2026-05-29,Django sin cadenas,Western,2012,165,Quentin Tarantino,2010,2026-05
+209,4,Claudia,Argentina,7,2026-05-30,Parásitos,Thriller,2019,132,Bong Joon-ho,2010,2026-05
+210,1,Andrés,Perú,8,2026-05-30,El Padrino,Crimen,1972,175,Francis Ford Coppola,1970,2026-05
+211,29,Daniela,Perú,9,2026-06-01,Volver al futuro,Ciencia ficción,1985,116,Robert Zemeckis,1980,2026-06
+212,15,Lorena,Argentina,9,2026-06-01,El Silencio de los Inocentes,Thriller,1991,118,Jonathan Demme,1990,2026-06
+213,3,Rosa,Argentina,9,2026-06-01,Coco,Animación,2017,105,Lee Unkrich,2010,2026-06
+214,12,Elena,Perú,7,2026-06-02,Gladiador,Acción,2000,155,Ridley Scott,2000,2026-06
+215,22,Camila,Perú,8,2026-06-03,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-06
+216,4,Carmen,Perú,7,2026-06-04,Parásitos,Thriller,2019,132,Bong Joon-ho,2010,2026-06
+217,19,Felipe,Colombia,7,2026-06-04,El Laberinto del Fauno,Fantasía,2006,118,Guillermo del Toro,2000,2026-06
+218,4,Lorena,Argentina,9,2026-06-05,Parásitos,Thriller,2019,132,Bong Joon-ho,2010,2026-06
+219,4,María,Perú,9,2026-06-05,Parásitos,Thriller,2019,132,Bong Joon-ho,2010,2026-06
+220,24,Ricardo,México,9,2026-06-06,El viaje de Chihiro,Animación,2001,125,Hayao Miyazaki,2000,2026-06
+221,28,Iván,Perú,9,2026-06-06,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-06
+222,2,Camila,Perú,9,2026-06-07,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-06
+223,18,Teresa,México,10,2026-06-08,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-06
+224,27,María,Perú,6,2026-06-08,Intensamente,Animación,2015,95,Pete Docter,2010,2026-06
+225,16,Jorge,Chile,9,2026-06-08,La La Land,Musical,2016,128,Damien Chazelle,2010,2026-06
+226,22,Daniela,Perú,8,2026-06-09,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-06
+227,11,Sergio,Chile,7,2026-06-10,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-06
+228,9,Sofía,España,7,2026-06-10,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-06
+229,7,Felipe,Colombia,10,2026-06-11,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-06
+230,1,Jorge,Chile,8,2026-06-11,El Padrino,Crimen,1972,175,Francis Ford Coppola,1970,2026-06
+231,8,María,Perú,8,2026-06-11,Titanic,Romance,1997,194,James Cameron,1990,2026-06
+232,4,Joaquín,Colombia,7,2026-06-12,Parásitos,Thriller,2019,132,Bong Joon-ho,2010,2026-06
+233,11,Gabriela,Argentina,10,2026-06-14,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-06
+234,22,Lorena,Argentina,8,2026-06-15,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-06
+235,27,María,Perú,7,2026-06-16,Intensamente,Animación,2015,95,Pete Docter,2010,2026-06
+236,3,Luis,Perú,8,2026-06-16,Coco,Animación,2017,105,Lee Unkrich,2010,2026-06
+237,2,Natalia,España,9,2026-06-17,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-06
+238,18,Joaquín,Colombia,6,2026-06-17,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-06
+239,15,Paola,Colombia,8,2026-06-18,El Silencio de los Inocentes,Thriller,1991,118,Jonathan Demme,1990,2026-06
+240,14,Joaquín,Colombia,5,2026-06-19,Buscando a Nemo,Animación,2003,100,Andrew Stanton,2000,2026-06
+241,9,Carlos,Perú,8,2026-06-19,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-06
+242,7,Tomás,Colombia,7,2026-06-21,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-06
+243,12,Natalia,España,8,2026-06-22,Gladiador,Acción,2000,155,Ridley Scott,2000,2026-06
+244,12,Fernanda,Perú,9,2026-06-23,Gladiador,Acción,2000,155,Ridley Scott,2000,2026-06
+245,7,Gabriela,Argentina,9,2026-06-23,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-06
+246,5,Hugo,Perú,7,2026-06-23,Origen,Ciencia ficción,2010,148,Christopher Nolan,2010,2026-06
+247,11,Hugo,Perú,9,2026-06-23,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-06
+248,21,Carmen,Perú,8,2026-06-23,"Alien, el octavo pasajero",Terror,1979,117,Ridley Scott,1970,2026-06
+249,27,Natalia,España,7,2026-06-23,Intensamente,Animación,2015,95,Pete Docter,2010,2026-06
+250,26,Patricia,Perú,8,2026-06-24,Django sin cadenas,Western,2012,165,Quentin Tarantino,2010,2026-06
+251,9,Miguel,Perú,8,2026-06-24,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-06
+252,7,Miguel,Perú,7,2026-06-25,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-06
+253,22,Diego,Perú,8,2026-06-26,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-06
+254,29,Lucía,Chile,8,2026-06-26,Volver al futuro,Ciencia ficción,1985,116,Robert Zemeckis,1980,2026-06
+255,26,Felipe,Colombia,9,2026-06-29,Django sin cadenas,Western,2012,165,Quentin Tarantino,2010,2026-06
+256,25,Carlos,Perú,6,2026-06-29,Whiplash,Drama,2014,106,Damien Chazelle,2010,2026-06
+257,13,Elena,Perú,9,2026-06-29,Toy Story,Animación,1995,81,John Lasseter,1990,2026-06
+258,8,Mónica,Argentina,7,2026-06-29,Titanic,Romance,1997,194,James Cameron,1990,2026-06
+259,25,Paola,Colombia,10,2026-06-30,Whiplash,Drama,2014,106,Damien Chazelle,2010,2026-06
+260,11,Tomás,Colombia,9,2026-06-30,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-06
+261,7,Raúl,Perú,7,2026-07-01,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-07
+262,27,Sofía,España,8,2026-07-01,Intensamente,Animación,2015,95,Pete Docter,2010,2026-07
+263,11,Ricardo,México,10,2026-07-05,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-07
+264,13,Daniela,Perú,9,2026-07-06,Toy Story,Animación,1995,81,John Lasseter,1990,2026-07
+265,9,Joaquín,Colombia,10,2026-07-08,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-07
+266,3,Sofía,España,7,2026-07-10,Coco,Animación,2017,105,Lee Unkrich,2010,2026-07
+267,16,Andrés,Perú,8,2026-07-11,La La Land,Musical,2016,128,Damien Chazelle,2010,2026-07
+268,11,Fernanda,Perú,9,2026-07-11,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-07
+269,18,Silvia,Argentina,9,2026-07-12,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-07
+270,11,Carmen,Perú,8,2026-07-13,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-07
+271,26,Sofía,España,8,2026-07-14,Django sin cadenas,Western,2012,165,Quentin Tarantino,2010,2026-07
+272,28,Lorena,Argentina,7,2026-07-14,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-07
+273,23,Sofía,España,6,2026-07-15,Psicosis,Terror,1960,109,Alfred Hitchcock,1960,2026-07
+274,8,Claudia,Argentina,9,2026-07-15,Titanic,Romance,1997,194,James Cameron,1990,2026-07
+275,5,Ricardo,México,7,2026-07-15,Origen,Ciencia ficción,2010,148,Christopher Nolan,2010,2026-07
+276,26,María,Perú,6,2026-07-18,Django sin cadenas,Western,2012,165,Quentin Tarantino,2010,2026-07
+277,5,Patricia,Perú,9,2026-07-19,Origen,Ciencia ficción,2010,148,Christopher Nolan,2010,2026-07
+278,14,Luis,Perú,8,2026-07-19,Buscando a Nemo,Animación,2003,100,Andrew Stanton,2000,2026-07
+279,18,Natalia,España,8,2026-07-23,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-07
+280,28,Teresa,México,9,2026-07-23,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-07
+281,9,Teresa,México,9,2026-07-24,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-07
+282,18,Rosa,Argentina,10,2026-07-26,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-07
+283,12,Hugo,Perú,6,2026-07-26,Gladiador,Acción,2000,155,Ridley Scott,2000,2026-07
+284,16,Hugo,Perú,7,2026-07-27,La La Land,Musical,2016,128,Damien Chazelle,2010,2026-07
+285,7,Lucía,Chile,10,2026-07-27,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-07
+286,6,Claudia,Argentina,6,2026-07-28,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-07
+287,25,Tomás,Colombia,8,2026-07-28,Whiplash,Drama,2014,106,Damien Chazelle,2010,2026-07
+288,17,Elena,Perú,7,2026-07-29,Joker,Drama,2019,122,Todd Phillips,2010,2026-07
+289,5,Iván,Perú,10,2026-07-30,Origen,Ciencia ficción,2010,148,Christopher Nolan,2010,2026-07
+290,1,Sergio,Chile,10,2026-07-30,El Padrino,Crimen,1972,175,Francis Ford Coppola,1970,2026-07
+291,8,Diego,Perú,7,2026-07-30,Titanic,Romance,1997,194,James Cameron,1990,2026-07
+292,28,Pedro,México,9,2026-07-31,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-07
+293,11,Paola,Colombia,10,2026-07-31,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-07
+294,28,Rosa,Argentina,9,2026-08-01,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-08
+295,11,Rodrigo,España,9,2026-08-03,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-08
+296,27,Sofía,España,9,2026-08-06,Intensamente,Animación,2015,95,Pete Docter,2010,2026-08
+297,18,Daniela,Perú,8,2026-08-06,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-08
+298,2,Hugo,Perú,10,2026-08-06,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-08
+299,24,Carmen,Perú,8,2026-08-08,El viaje de Chihiro,Animación,2001,125,Hayao Miyazaki,2000,2026-08
+300,15,Silvia,Argentina,9,2026-08-11,El Silencio de los Inocentes,Thriller,1991,118,Jonathan Demme,1990,2026-08
+301,11,Elena,Perú,8,2026-08-11,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-08
+302,9,Rosa,Argentina,8,2026-08-12,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-08
+303,22,Felipe,Colombia,9,2026-08-12,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-08
+304,5,Martín,Colombia,7,2026-08-12,Origen,Ciencia ficción,2010,148,Christopher Nolan,2010,2026-08
+305,13,Mónica,Argentina,9,2026-08-13,Toy Story,Animación,1995,81,John Lasseter,1990,2026-08
+306,22,Javier,Colombia,6,2026-08-14,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-08
+307,9,Lorena,Argentina,10,2026-08-14,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-08
+308,7,Óscar,Perú,9,2026-08-14,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-08
+309,4,Lucía,Chile,9,2026-08-15,Parásitos,Thriller,2019,132,Bong Joon-ho,2010,2026-08
+310,11,Álvaro,Chile,9,2026-08-15,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-08
+311,18,Javier,Colombia,7,2026-08-15,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-08
+312,28,Miguel,Perú,9,2026-08-16,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-08
+313,20,Ricardo,México,9,2026-08-16,Amélie,Comedia,2001,122,Jean-Pierre Jeunet,2000,2026-08
+314,5,Carmen,Perú,6,2026-08-18,Origen,Ciencia ficción,2010,148,Christopher Nolan,2010,2026-08
+315,17,Álvaro,Chile,6,2026-08-18,Joker,Drama,2019,122,Todd Phillips,2010,2026-08
+316,23,Natalia,España,10,2026-08-19,Psicosis,Terror,1960,109,Alfred Hitchcock,1960,2026-08
+317,10,María,Perú,6,2026-08-19,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-08
+318,8,Carlos,Perú,7,2026-08-19,Titanic,Romance,1997,194,James Cameron,1990,2026-08
+319,10,Rodrigo,España,8,2026-08-20,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-08
+320,22,Camila,Perú,8,2026-08-21,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-08
+321,30,Fernanda,Perú,8,2026-08-21,Amores perros,Drama,2000,154,Alejandro González Iñárritu,2000,2026-08
+322,20,Gabriela,Argentina,7,2026-08-21,Amélie,Comedia,2001,122,Jean-Pierre Jeunet,2000,2026-08
+323,2,Lucía,Chile,10,2026-08-22,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-08
+324,14,Diego,Perú,6,2026-08-22,Buscando a Nemo,Animación,2003,100,Andrew Stanton,2000,2026-08
+325,17,Óscar,Perú,7,2026-08-23,Joker,Drama,2019,122,Todd Phillips,2010,2026-08
+326,20,Hugo,Perú,10,2026-08-23,Amélie,Comedia,2001,122,Jean-Pierre Jeunet,2000,2026-08
+327,8,Tomás,Colombia,9,2026-08-23,Titanic,Romance,1997,194,James Cameron,1990,2026-08
+328,11,Raúl,Perú,9,2026-08-24,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-08
+329,16,Camila,Perú,9,2026-08-25,La La Land,Musical,2016,128,Damien Chazelle,2010,2026-08
+330,17,Carmen,Perú,9,2026-08-25,Joker,Drama,2019,122,Todd Phillips,2010,2026-08
+331,6,Diego,Perú,9,2026-08-25,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-08
+332,5,Álvaro,Chile,9,2026-08-26,Origen,Ciencia ficción,2010,148,Christopher Nolan,2010,2026-08
+333,24,Pedro,México,9,2026-08-26,El viaje de Chihiro,Animación,2001,125,Hayao Miyazaki,2000,2026-08
+334,16,Rosa,Argentina,8,2026-08-27,La La Land,Musical,2016,128,Damien Chazelle,2010,2026-08
+335,6,Ana,Colombia,8,2026-08-27,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-08
+336,10,Silvia,Argentina,10,2026-08-28,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-08
+337,4,Valeria,México,8,2026-08-29,Parásitos,Thriller,2019,132,Bong Joon-ho,2010,2026-08
+338,14,Lorena,Argentina,7,2026-08-31,Buscando a Nemo,Animación,2003,100,Andrew Stanton,2000,2026-08
+339,18,Raúl,Perú,8,2026-08-31,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-08
+340,11,Camila,Perú,10,2026-09-01,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-09
+341,2,Ricardo,México,8,2026-09-01,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-09
+342,3,Lucía,Chile,9,2026-09-01,Coco,Animación,2017,105,Lee Unkrich,2010,2026-09
+343,5,Álvaro,Chile,8,2026-09-04,Origen,Ciencia ficción,2010,148,Christopher Nolan,2010,2026-09
+344,19,Patricia,Perú,8,2026-09-05,El Laberinto del Fauno,Fantasía,2006,118,Guillermo del Toro,2000,2026-09
+345,7,Joaquín,Colombia,8,2026-09-07,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-09
+346,10,Rosa,Argentina,9,2026-09-07,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-09
+347,30,Sofía,España,9,2026-09-09,Amores perros,Drama,2000,154,Alejandro González Iñárritu,2000,2026-09
+348,10,Teresa,México,9,2026-09-10,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-09
+349,10,Andrés,Perú,7,2026-09-11,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-09
+350,1,Carlos,Perú,10,2026-09-12,El Padrino,Crimen,1972,175,Francis Ford Coppola,1970,2026-09
+351,1,Fernanda,Perú,10,2026-09-14,El Padrino,Crimen,1972,175,Francis Ford Coppola,1970,2026-09
+352,10,Paola,Colombia,9,2026-09-14,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-09
+353,2,Claudia,Argentina,8,2026-09-15,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-09
+354,29,Valeria,México,6,2026-09-15,Volver al futuro,Ciencia ficción,1985,116,Robert Zemeckis,1980,2026-09
+355,11,Mónica,Argentina,8,2026-09-15,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-09
+356,28,Mónica,Argentina,9,2026-09-16,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-09
+357,22,Hugo,Perú,8,2026-09-17,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-09
+358,18,Lucía,Chile,8,2026-09-17,Mad Max: Furia en el camino,Acción,2015,120,George Miller,2010,2026-09
+359,17,Jorge,Chile,8,2026-09-17,Joker,Drama,2019,122,Todd Phillips,2010,2026-09
+360,6,Sofía,España,9,2026-09-17,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-09
+361,28,Gabriela,Argentina,9,2026-09-18,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-09
+362,3,Iván,Perú,8,2026-09-18,Coco,Animación,2017,105,Lee Unkrich,2010,2026-09
+363,6,Jorge,Chile,7,2026-09-26,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-09
+364,8,Patricia,Perú,8,2026-09-27,Titanic,Romance,1997,194,James Cameron,1990,2026-09
+365,11,Álvaro,Chile,9,2026-09-27,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-09
+366,14,Valeria,México,7,2026-09-27,Buscando a Nemo,Animación,2003,100,Andrew Stanton,2000,2026-09
+367,29,Lucía,Chile,9,2026-09-27,Volver al futuro,Ciencia ficción,1985,116,Robert Zemeckis,1980,2026-09
+368,1,Silvia,Argentina,9,2026-09-28,El Padrino,Crimen,1972,175,Francis Ford Coppola,1970,2026-09
+369,5,Raúl,Perú,10,2026-09-29,Origen,Ciencia ficción,2010,148,Christopher Nolan,2010,2026-09
+370,17,Sergio,Chile,7,2026-10-01,Joker,Drama,2019,122,Todd Phillips,2010,2026-10
+371,2,Álvaro,Chile,9,2026-10-02,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-10
+372,11,Lucía,Chile,10,2026-10-03,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-10
+373,22,Patricia,Perú,10,2026-10-03,El Resplandor,Terror,1980,144,Stanley Kubrick,1980,2026-10
+374,20,Javier,Colombia,6,2026-10-03,Amélie,Comedia,2001,122,Jean-Pierre Jeunet,2000,2026-10
+375,5,Miguel,Perú,7,2026-10-04,Origen,Ciencia ficción,2010,148,Christopher Nolan,2010,2026-10
+376,10,Raúl,Perú,9,2026-10-04,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-10
+377,2,Andrés,Perú,8,2026-10-07,Matrix,Ciencia ficción,1999,136,Lana y Lilly Wachowski,1990,2026-10
+378,17,Martín,Colombia,8,2026-10-08,Joker,Drama,2019,122,Todd Phillips,2010,2026-10
+379,4,Claudia,Argentina,9,2026-10-09,Parásitos,Thriller,2019,132,Bong Joon-ho,2010,2026-10
+380,8,Óscar,Perú,7,2026-10-09,Titanic,Romance,1997,194,James Cameron,1990,2026-10
+381,16,Ana,Colombia,9,2026-10-11,La La Land,Musical,2016,128,Damien Chazelle,2010,2026-10
+382,7,Carlos,Perú,8,2026-10-11,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-10
+383,26,Raúl,Perú,9,2026-10-11,Django sin cadenas,Western,2012,165,Quentin Tarantino,2010,2026-10
+384,4,Óscar,Perú,10,2026-10-13,Parásitos,Thriller,2019,132,Bong Joon-ho,2010,2026-10
+385,29,Tomás,Colombia,9,2026-10-13,Volver al futuro,Ciencia ficción,1985,116,Robert Zemeckis,1980,2026-10
+386,24,Joaquín,Colombia,7,2026-10-15,El viaje de Chihiro,Animación,2001,125,Hayao Miyazaki,2000,2026-10
+387,3,Iván,Perú,8,2026-10-15,Coco,Animación,2017,105,Lee Unkrich,2010,2026-10
+388,28,Martín,Colombia,7,2026-10-16,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-10
+389,10,Rosa,Argentina,10,2026-10-18,Interestelar,Ciencia ficción,2014,169,Christopher Nolan,2010,2026-10
+390,29,Hugo,Perú,9,2026-10-22,Volver al futuro,Ciencia ficción,1985,116,Robert Zemeckis,1980,2026-10
+391,28,Javier,Colombia,10,2026-10-23,Cadena perpetua,Drama,1994,142,Frank Darabont,1990,2026-10
+392,14,Iván,Perú,9,2026-10-24,Buscando a Nemo,Animación,2003,100,Andrew Stanton,2000,2026-10
+393,25,Martín,Colombia,8,2026-10-24,Whiplash,Drama,2014,106,Damien Chazelle,2010,2026-10
+394,6,Sofía,España,9,2026-10-25,Pulp Fiction,Crimen,1994,154,Quentin Tarantino,1990,2026-10
+395,21,Iván,Perú,10,2026-10-26,"Alien, el octavo pasajero",Terror,1979,117,Ridley Scott,1970,2026-10
+396,7,Fernanda,Perú,9,2026-10-27,El Rey León,Animación,1994,88,Roger Allers y Rob Minkoff,1990,2026-10
+397,1,Lorena,Argentina,9,2026-10-28,El Padrino,Crimen,1972,175,Francis Ford Coppola,1970,2026-10
+398,19,Fernanda,Perú,6,2026-10-29,El Laberinto del Fauno,Fantasía,2006,118,Guillermo del Toro,2000,2026-10
+399,9,Ricardo,México,10,2026-10-29,Forrest Gump,Drama,1994,142,Robert Zemeckis,1990,2026-10
+400,11,Javier,Colombia,7,2026-10-30,El Caballero de la Noche,Acción,2008,152,Christopher Nolan,2000,2026-10
